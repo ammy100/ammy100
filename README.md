@@ -1,10 +1,10 @@
-- 👋 Hi, I’m smurk 0
-- 👀 I’m interested in gang bang n product...
-- 🌱 I’m currently learning .cyberpunk ..
-- 💞️ I’m looking to collaborate on ...gamming 
-- 📫 How to reach me .0752476315 ..
-- 😄 Pronouns: .🤣 ..
-- ⚡ Fun fact: Don be a hoe ni99@ ...
+### Hi there 👋
+
+I'm a passionate developer interested in building innovative products. I'm always learning and exploring new technologies.
+
+- 🌱 I’m currently learning more about web development and cybersecurity.
+- 💞️ I’m looking to collaborate on exciting open-source projects.
+- 📫 You can reach me via my GitHub profile.
 
 <!---
 ammy100/ammy100 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
