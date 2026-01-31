@@ -1,0 +1,3 @@
+## 2026-01-31 - Improving scannability and professional tone in Profile READMEs
+**Learning:** Profile READMEs often serve as a first impression. Inconsistent punctuation and lack of visual hierarchy (headers, bold labels) can make it difficult for visitors to quickly grasp key information. Additionally, removing offensive or inappropriate content is crucial for maintaining a positive user experience and a professional environment.
+**Action:** When working on profile repositories, always ensure a clear document hierarchy with headers and use bold text for labels to improve scannability. Proactively identify and suggest removal of content that negatively impacts the UX.
