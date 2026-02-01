@@ -1,0 +1,3 @@
+## 2025-05-14 - Scannability and Hierarchy in Profile READMEs
+**Learning:** For GitHub profile READMEs, scannability is significantly improved by using a level 1 heading for the name/introduction and bold labels for descriptive categories. This provides a clear visual hierarchy and helps users quickly find relevant information. Removing offensive content also ensures a welcoming and professional user experience while preserving personal identity markers.
+**Action:** Always structure profile READMEs with a clear H1 header and bold category labels to improve both accessibility (screen readers) and visual UX (scannability).
