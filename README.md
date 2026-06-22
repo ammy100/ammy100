@@ -1,7 +1,7 @@
 
 - 🌱 I’m currently learning .cyberpunk ..
 - 💞️ I’m looking to collaborate on ...gamming 
-- 📫 How to reach me .0752476315 ..
+- 📫 How to reach me .0752****** ..
 - 😄 Pronouns: .🤣 ..
 - ⚡ Fun fact: Don be a hoe ni99@ ...
 
