@@ -1,5 +1,4 @@
-- 👋 Hi, I’m smurk 0
-- 👀 I’m interested in gang bang n product...
+
 - 🌱 I’m currently learning .cyberpunk ..
 - 💞️ I’m looking to collaborate on ...gamming 
 - 📫 How to reach me .0752476315 ..
